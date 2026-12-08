@@ -34,7 +34,7 @@ I fix bugs upstream in the libraries I build with.
   * [#3826](https://github.com/fuma-nama/fumadocs/pull/3826): the MDX client loader typed every page's `frontmatter` and `default` exports as `unknown`, a type regression for all of its users. Shipped in `fumadocs-mdx` 15.6.1.
   * [#3856](https://github.com/fuma-nama/fumadocs/pull/3856): with TanStack Router, `usePathname()` gave components that mount during a navigation the next page's path, causing React hydration mismatches. Shipped in `fumadocs-core` 16.19.3.
   * [#3857](https://github.com/fuma-nama/fumadocs/pull/3857): every code block rendered an unnamed region landmark, so any page with two or more failed axe-core's `landmark-unique` accessibility rule. Shipped in `fumadocs-ui` 16.19.3.
-  * [#3996](https://github.com/fuma-nama/fumadocs/pull/3996): on a phone, a docs page whose content was still loading lost its server-rendered HTML right after hydration and showed the loading fallback, because `useMediaQuery()` switched the sidebar to drawer mode in a synchronous render. Merged with a follow-up commit from the maintainer. Ships in the next `fumadocs-core` release.
+  * [#3996](https://github.com/fuma-nama/fumadocs/pull/3996): on a phone, a docs page whose content was still loading lost its server-rendered HTML right after hydration and showed the loading fallback, because `useMediaQuery()` switched the sidebar to drawer mode in a synchronous render. Merged with a follow-up commit from the maintainer. Shipped in `fumadocs-core` 16.20.0.
 * **[Takumi](https://github.com/kane50613/takumi)** (3k+ stars)
   * [#2560](https://github.com/kane50613/takumi/pull/2560): in the Rust rendering core, a font registered as `Geist` was hidden by the built-in, Latin-only Geist, so Cyrillic and Latin Extended text rendered as missing-glyph boxes, including through `googleFonts(["Geist"])`. Merged with follow-up commits from the maintainer. Shipped in Takumi 2.21.0.
 
@@ -42,11 +42,13 @@ I fix bugs upstream in the libraries I build with.
 
 * **[Motion](https://github.com/motiondivision/motion)** (35k+ stars)
   * [#4089](https://github.com/motiondivision/motion/issues/4089): `LazyMotion` turned a failed async `features` import into an unhandled promise rejection. The repository only accepts pull requests from collaborators, so I posted a fix with a test on a branch, and the maintainer landed the same approach in [#4093](https://github.com/motiondivision/motion/pull/4093). Shipped in `motion` 15.0.0.
+* **[Better Auth](https://github.com/better-auth/better-auth)** (31k+ stars)
+  * [#12873](https://github.com/better-auth/better-auth/pull/12873): with the `haveIBeenPwned()` plugin enabled, `password.hash` threw "No auth context found" when called outside a request, such as in a seed or migration script. The maintainer landed the same change in [#13136](https://github.com/better-auth/better-auth/pull/13136), with me as co-author. Ships in the next `better-auth` release.
 
 **In review**
 
-* **[Better Auth](https://github.com/better-auth/better-auth)** (30k+ stars)
-  * [#12873](https://github.com/better-auth/better-auth/pull/12873): with the `haveIBeenPwned()` plugin enabled, `password.hash` threw "No auth context found" when called outside a request, such as in a seed or migration script.
+* **[React Spectrum](https://github.com/adobe/react-spectrum)** (16k+ stars)
+  * [#11094](https://github.com/adobe/react-spectrum/issues/11094) (issue with a proposed fix, under discussion with the maintainers): loading `react-aria` made the browser recalculate styles and layout synchronously, because its keyboard module measured the visual viewport while it was imported, lengthening the task that hydrates a server-rendered page.
 * **[TanStack Router](https://github.com/TanStack/router)** (15k+ stars)
   * [#8934](https://github.com/TanStack/router/pull/8934): with SSR scroll restoration, the first render after hydration scrolled the window back to the top, undoing any scrolling a visitor did while the page hydrated.
   * [#9083](https://github.com/TanStack/router/pull/9083): in WebKit browsers such as Safari, leaving a page while it was still hydrating could mark the next page's hydration data as used or delete it, so the next page could fail to hydrate.
