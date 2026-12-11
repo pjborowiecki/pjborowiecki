@@ -52,6 +52,9 @@ I fix bugs upstream in the libraries I build with.
 * **[TanStack Router](https://github.com/TanStack/router)** (15k+ stars)
   * [#8934](https://github.com/TanStack/router/pull/8934): with SSR scroll restoration, the first render after hydration scrolled the window back to the top, undoing any scrolling a visitor did while the page hydrated.
   * [#9083](https://github.com/TanStack/router/pull/9083): in WebKit browsers such as Safari, leaving a page while it was still hydrating could mark the next page's hydration data as used or delete it, so the next page could fail to hydrate. The root cause is in WebKit, which I reported as [bug 335145](https://bugs.webkit.org/show_bug.cgi?id=335145).
+* **[Fumadocs](https://github.com/fuma-nama/fumadocs)** (13k+ stars)
+  * [#4090](https://github.com/fuma-nama/fumadocs/pull/4090): on a phone, the docs layout built the closed sidebar drawer right after hydration and played its closing animation while it was hidden, and both sidebars measured their links though neither was shown, adding main-thread work while a docs page loaded.
+  * [#4092](https://github.com/fuma-nama/fumadocs/pull/4092): the inline table of contents couldn't be opened before the page hydrated or with JavaScript turned off, a tap before hydration was lost, and in `@fumadocs/base-ui` its chevron never turned when it opened.
 
 <br>
 
