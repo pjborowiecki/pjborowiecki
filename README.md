@@ -35,6 +35,7 @@ I fix bugs upstream in the libraries I build with.
   * [#3856](https://github.com/fuma-nama/fumadocs/pull/3856): with TanStack Router, `usePathname()` gave components that mount during a navigation the next page's path, causing React hydration mismatches. Shipped in `fumadocs-core` 16.19.3.
   * [#3857](https://github.com/fuma-nama/fumadocs/pull/3857): every code block rendered an unnamed region landmark, so any page with two or more failed axe-core's `landmark-unique` accessibility rule. Shipped in `fumadocs-ui` 16.19.3.
   * [#3996](https://github.com/fuma-nama/fumadocs/pull/3996): on a phone, a docs page whose content was still loading lost its server-rendered HTML right after hydration and showed the loading fallback, because `useMediaQuery()` switched the sidebar to drawer mode in a synchronous render. Merged with a follow-up commit from the maintainer. Shipped in `fumadocs-core` 16.20.0.
+  * [#4092](https://github.com/fuma-nama/fumadocs/pull/4092): in `@fumadocs/base-ui`, the inline table of contents' chevron never turned when the list opened. Ships in the next `@fumadocs/base-ui` release.
 * **[Takumi](https://github.com/kane50613/takumi)** (3k+ stars)
   * [#2560](https://github.com/kane50613/takumi/pull/2560): in the Rust rendering core, a font registered as `Geist` was hidden by the built-in, Latin-only Geist, so Cyrillic and Latin Extended text rendered as missing-glyph boxes, including through `googleFonts(["Geist"])`. Merged with follow-up commits from the maintainer. Shipped in Takumi 2.21.0.
 
@@ -52,9 +53,6 @@ I fix bugs upstream in the libraries I build with.
 * **[TanStack Router](https://github.com/TanStack/router)** (15k+ stars)
   * [#8934](https://github.com/TanStack/router/pull/8934): with SSR scroll restoration, the first render after hydration scrolled the window back to the top, undoing any scrolling a visitor did while the page hydrated.
   * [#9083](https://github.com/TanStack/router/pull/9083): in WebKit browsers such as Safari, leaving a page while it was still hydrating could mark the next page's hydration data as used or delete it, so the next page could fail to hydrate. The root cause is in WebKit, which I reported as [bug 335145](https://bugs.webkit.org/show_bug.cgi?id=335145).
-* **[Fumadocs](https://github.com/fuma-nama/fumadocs)** (13k+ stars)
-  * [#4090](https://github.com/fuma-nama/fumadocs/pull/4090): on a phone, the docs layout built the closed sidebar drawer right after hydration and played its closing animation while it was hidden, and both sidebars measured their links though neither was shown, adding main-thread work while a docs page loaded.
-  * [#4092](https://github.com/fuma-nama/fumadocs/pull/4092): the inline table of contents couldn't be opened before the page hydrated or with JavaScript turned off, a tap before hydration was lost, and in `@fumadocs/base-ui` its chevron never turned when it opened.
 
 <br>
 
