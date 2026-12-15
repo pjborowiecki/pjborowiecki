@@ -50,6 +50,8 @@ I fix bugs upstream in the libraries I build with.
 
 * **[React Spectrum](https://github.com/adobe/react-spectrum)** (16k+ stars)
   * [#11094](https://github.com/adobe/react-spectrum/issues/11094) (issue with a proposed fix, under discussion with the maintainers): loading `react-aria` made the browser recalculate styles and layout synchronously, because its keyboard module measured the visual viewport while it was imported, lengthening the task that hydrates a server-rendered page.
+* **[Fumadocs](https://github.com/fuma-nama/fumadocs)** (13k+ stars)
+  * [#4104](https://github.com/fuma-nama/fumadocs/pull/4104): since `fumadocs-mdx` 16, the Vite plugin failed to compile an MDX page that another Vite plugin serves as a virtual module, because it read the modification time of a path that only exists in memory.
 * **[TanStack Router](https://github.com/TanStack/router)** (15k+ stars)
   * [#8934](https://github.com/TanStack/router/pull/8934): with SSR scroll restoration, the first render after hydration scrolled the window back to the top, undoing any scrolling a visitor did while the page hydrated.
   * [#9083](https://github.com/TanStack/router/pull/9083): in WebKit browsers such as Safari, leaving a page while it was still hydrating could mark the next page's hydration data as used or delete it, so the next page could fail to hydrate. The root cause is in WebKit, which I reported as [bug 335145](https://bugs.webkit.org/show_bug.cgi?id=335145).
