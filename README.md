@@ -36,6 +36,7 @@ I fix bugs upstream in the libraries I build with.
   * [#3857](https://github.com/fuma-nama/fumadocs/pull/3857): every code block rendered an unnamed region landmark, so any page with two or more failed axe-core's `landmark-unique` accessibility rule. Shipped in `fumadocs-ui` 16.19.3.
   * [#3996](https://github.com/fuma-nama/fumadocs/pull/3996): on a phone, a docs page whose content was still loading lost its server-rendered HTML right after hydration and showed the loading fallback, because `useMediaQuery()` switched the sidebar to drawer mode in a synchronous render. Merged with a follow-up commit from the maintainer. Shipped in `fumadocs-core` 16.20.0.
   * [#4092](https://github.com/fuma-nama/fumadocs/pull/4092): in `@fumadocs/base-ui`, the inline table of contents' chevron never turned when the list opened. Shipped in `@fumadocs/base-ui` 16.20.5.
+  * [#4104](https://github.com/fuma-nama/fumadocs/pull/4104): since `fumadocs-mdx` 16, the Vite plugin failed to compile an MDX page that another Vite plugin serves as a virtual module, because it read the modification time of a path that only exists in memory. Shipped in `fumadocs-mdx` 16.1.3.
 * **[Takumi](https://github.com/kane50613/takumi)** (3k+ stars)
   * [#2560](https://github.com/kane50613/takumi/pull/2560): in the Rust rendering core, a font registered as `Geist` was hidden by the built-in, Latin-only Geist, so Cyrillic and Latin Extended text rendered as missing-glyph boxes, including through `googleFonts(["Geist"])`. Merged with follow-up commits from the maintainer. Shipped in Takumi 2.21.0.
 
@@ -53,8 +54,6 @@ I fix bugs upstream in the libraries I build with.
 * **[TanStack Router](https://github.com/TanStack/router)** (15k+ stars)
   * [#8934](https://github.com/TanStack/router/pull/8934): with SSR scroll restoration, the first render after hydration scrolled the window back to the top, undoing any scrolling a visitor did while the page hydrated.
   * [#9083](https://github.com/TanStack/router/pull/9083): in WebKit browsers such as Safari, leaving a page while it was still hydrating could mark the next page's hydration data as used or delete it, so the next page could fail to hydrate. The root cause is in WebKit, which I reported as [bug 335145](https://bugs.webkit.org/show_bug.cgi?id=335145).
-* **[Fumadocs](https://github.com/fuma-nama/fumadocs)** (13k+ stars)
-  * [#4104](https://github.com/fuma-nama/fumadocs/pull/4104): since `fumadocs-mdx` 16, the Vite plugin failed to compile an MDX page that another Vite plugin serves as a virtual module, because it read the modification time of a path that only exists in memory.
 * **[ZBSearch](https://github.com/micheleriva/zbsearch)** (300+ stars)
   * [#97](https://github.com/micheleriva/zbsearch/pull/97): once an index was frozen, a search for a word that is also a property of every JavaScript object, such as `constructor`, returned an extra hit with no document, so code that reads each hit's document threw.
 
