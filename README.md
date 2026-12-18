@@ -45,7 +45,7 @@ I fix bugs upstream in the libraries I build with.
 * **[Motion](https://github.com/motiondivision/motion)** (35k+ stars)
   * [#4089](https://github.com/motiondivision/motion/issues/4089): `LazyMotion` turned a failed async `features` import into an unhandled promise rejection. The repository only accepts pull requests from collaborators, so I posted a fix with a test on a branch, and the maintainer landed the same approach in [#4093](https://github.com/motiondivision/motion/pull/4093). Shipped in `motion` 15.0.0.
 * **[Better Auth](https://github.com/better-auth/better-auth)** (31k+ stars)
-  * [#12873](https://github.com/better-auth/better-auth/pull/12873): with the `haveIBeenPwned()` plugin enabled, `password.hash` threw "No auth context found" when called outside a request, such as in a seed or migration script. The maintainer landed the same change in [#13136](https://github.com/better-auth/better-auth/pull/13136), with me as co-author. Ships in the next `better-auth` release.
+  * [#12873](https://github.com/better-auth/better-auth/pull/12873): with the `haveIBeenPwned()` plugin enabled, `password.hash` threw "No auth context found" when called outside a request, such as in a seed or migration script. The maintainer landed the same change in [#13136](https://github.com/better-auth/better-auth/pull/13136), with me as co-author. Shipped in `better-auth` 1.7.31.
 
 **In review**
 
