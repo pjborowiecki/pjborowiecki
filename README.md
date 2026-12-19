@@ -42,7 +42,7 @@ I fix bugs upstream in the libraries I build with.
 
 **Landed by the maintainer, crediting my patch**
 
-* **[Motion](https://github.com/motiondivision/motion)** (35k+ stars)
+* **[Motion](https://github.com/motiondivision/motion)** (36k+ stars)
   * [#4089](https://github.com/motiondivision/motion/issues/4089): `LazyMotion` turned a failed async `features` import into an unhandled promise rejection. The repository only accepts pull requests from collaborators, so I posted a fix with a test on a branch, and the maintainer landed the same approach in [#4093](https://github.com/motiondivision/motion/pull/4093). Shipped in `motion` 15.0.0.
 * **[Better Auth](https://github.com/better-auth/better-auth)** (31k+ stars)
   * [#12873](https://github.com/better-auth/better-auth/pull/12873): with the `haveIBeenPwned()` plugin enabled, `password.hash` threw "No auth context found" when called outside a request, such as in a seed or migration script. The maintainer landed the same change in [#13136](https://github.com/better-auth/better-auth/pull/13136), with me as co-author. Shipped in `better-auth` 1.7.31.
@@ -56,6 +56,8 @@ I fix bugs upstream in the libraries I build with.
   * [#9083](https://github.com/TanStack/router/pull/9083): in WebKit browsers such as Safari, leaving a page while it was still hydrating could mark the next page's hydration data as used or delete it, so the next page could fail to hydrate. The root cause is in WebKit, which I reported as [bug 335145](https://bugs.webkit.org/show_bug.cgi?id=335145).
 * **[WebKit](https://github.com/WebKit/WebKit)** (10k+ stars)
   * [Bug 336786](https://bugs.webkit.org/show_bug.cgi?id=336786) (bug report with a reduced test case): when scroll anchoring adjusts the position during a smooth `window.scrollTo()`, WebKit fires `scrollend` before the scroll has finished, then a second one at the target; Chromium fires one. On a long page the same adjustment sometimes stopped a smooth scroll to the top halfway.
+* **[Cloudflare Workers SDK](https://github.com/cloudflare/workers-sdk)** (4k+ stars)
+  * [#17628](https://github.com/cloudflare/workers-sdk/issues/17628) (issue, with an offer to send the fix): with `@cloudflare/vite-plugin` 2, `vite dev` could not load a Worker that imports a module `cloudflare.config.ts` also imports, because the plugin's file-access deny list covered that module, so a value both need, such as the Worker's name, had to be copied into the config.
 * **[ZBSearch](https://github.com/micheleriva/zbsearch)** (300+ stars)
   * [#97](https://github.com/micheleriva/zbsearch/pull/97): once an index was frozen, a search for a word that is also a property of every JavaScript object, such as `constructor`, returned an extra hit with no document, so code that reads each hit's document threw.
 
