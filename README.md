@@ -22,45 +22,6 @@ In all of these settings, most of my work has been about handling complexity: la
 
 <br>
 
-### Experience
-
-**IBM – Software Engineer, Financial Transaction Manager** · *Jul 2024 – present*
-
-* **Message entry and repair:** I build the flows for creating, viewing and repairing pain.001, pacs.008, pacs.009 and other ISO 20022 messages, on both the UI and the backend-for-frontend, working closely with other engineers. Recently I've focused mostly on repair, where operators fix payments that couldn't be processed automatically.
-* **Core data table:** I was entrusted with, and responsible for, replacing the deprecated Carbon for IBM Products Datagrid, one of the most important components in the product. I built the new table from scratch on TanStack Table with Carbon Design System components, following Carbon's recommended migration path, and other engineers have extended it since.
-* **Time zones and formatting:** responsible for time-zone handling and locale-aware formatting of dates, numbers and currency amounts across the application. These were handled inconsistently from screen to screen, so I built one shared approach and moved a large part of the application onto it.
-* **Backend-for-frontend:** parsing and generating ISO 20022 XML, transforming and validating JSON payloads, and mapping deeply nested message structures in both directions.
-* **AI-assisted development:** daily use of AI coding tools and agents within enterprise standards for code review, security and quality.
-* **Enterprise-scale quality:** large multi-section forms with standard-driven validation, plus accessibility, performance and maintainability in a large, long-lived codebase.
-
-**Freelance – Software Engineer** · *Mar 2022 – Jun 2024*
-
-* Sole engineer for small businesses, from the first conversation to deployment and support.
-* **Veterinary clinic:** a website with online booking, where the clinic confirms or rejects each request and the customer gets an email. I later rebuilt it in Next.js and PostgreSQL as [open source](https://github.com/pjborowiecki/ARKA-Veterinary-Clinic-Page-and-Appointment-Booking-System) (160+ stars).
-* **Jewellery brand:** a bilingual online shop with its own back office, since rebuilt on TanStack Start and Cloudflare.
-
-<br>
-
-### Education
-
-**BSc (Hons) Computer Science, Durham University (UK)** · *2019 – 2023* <br />
-Dissertation: *Probabilistic Time Series Forecasting with Diffusion*. <br />
-Modules included Reinforcement Learning (98%, the top result in my year) and Deep Learning.
-
-<br>
-
-### Own Projects
-
-**[SaaSy Land](https://github.com/saasyland/saasyland.com)** · *Oct 2023 – present* · ![GitHub stars](https://img.shields.io/github/stars/saasyland/saasyland.com?style=flat&label=stars) ![GitHub forks](https://img.shields.io/github/forks/saasyland/saasyland.com?style=flat&label=forks)
-
-* An open-source foundation for production-ready SaaS apps, with accounts, payments, an admin console and documentation in nine languages. Built on TanStack Start and Cloudflare Workers.
-
-**[reactprojects.com](https://reactprojects.com)** and **[angularprojects.com](https://angularprojects.com)** · *in progress*
-
-* Project-based courses on building complete full-stack apps.
-
-<br>
-
 ### Open Source
 
 I fix bugs upstream in the libraries I build with.
@@ -101,6 +62,45 @@ I fix bugs upstream in the libraries I build with.
   * [#17628](https://github.com/cloudflare/workers-sdk/issues/17628) (issue with a tested fix in [#17779](https://github.com/cloudflare/workers-sdk/pull/17779); the repository takes pull requests only from registered collaborators): with `@cloudflare/vite-plugin` 2, `vite dev` could not load a Worker that imports a module `cloudflare.config.ts` also imports, because the plugin's file-access deny list covered that module, so a value both need, such as the Worker's name, had to be copied into the config.
 * **[ZBSearch](https://github.com/micheleriva/zbsearch)** (300+ stars)
   * [#97](https://github.com/micheleriva/zbsearch/pull/97): once an index was frozen, a search for a word that is also a property of every JavaScript object, such as `constructor`, returned an extra hit with no document, so code that reads each hit's document threw.
+
+<br>
+
+### Experience
+
+**IBM – Software Engineer, Financial Transaction Manager** · *Jul 2024 – present*
+
+* **Message entry and repair:** I build the flows for creating, viewing and repairing pain.001, pacs.008, pacs.009 and other ISO 20022 messages, on both the UI and the backend-for-frontend, working closely with other engineers. Recently I've focused mostly on repair, where operators fix payments that couldn't be processed automatically.
+* **Core data table:** I was entrusted with, and responsible for, replacing the deprecated Carbon for IBM Products Datagrid, one of the most important components in the product. I built the new table from scratch on TanStack Table with Carbon Design System components, following Carbon's recommended migration path, and other engineers have extended it since.
+* **Time zones and formatting:** responsible for time-zone handling and locale-aware formatting of dates, numbers and currency amounts across the application. These were handled inconsistently from screen to screen, so I built one shared approach and moved a large part of the application onto it.
+* **Backend-for-frontend:** parsing and generating ISO 20022 XML, transforming and validating JSON payloads, and mapping deeply nested message structures in both directions.
+* **AI-assisted development:** daily use of AI coding tools and agents within enterprise standards for code review, security and quality.
+* **Enterprise-scale quality:** large multi-section forms with standard-driven validation, plus accessibility, performance and maintainability in a large, long-lived codebase.
+
+**Freelance – Software Engineer** · *Mar 2022 – Jun 2024*
+
+* Sole engineer for small businesses, from the first conversation to deployment and support.
+* **Veterinary clinic:** a website with online booking, where the clinic confirms or rejects each request and the customer gets an email. I later rebuilt it in Next.js and PostgreSQL as [open source](https://github.com/pjborowiecki/ARKA-Veterinary-Clinic-Page-and-Appointment-Booking-System) (160+ stars).
+* **Jewellery brand:** a bilingual online shop with its own back office, since rebuilt on TanStack Start and Cloudflare.
+
+<br>
+
+### Education
+
+**BSc (Hons) Computer Science, Durham University (UK)** · *2019 – 2023* <br />
+Dissertation: *Probabilistic Time Series Forecasting with Diffusion*. <br />
+Modules included Reinforcement Learning (98%, the top result in my year) and Deep Learning.
+
+<br>
+
+### Own Projects
+
+**[SaaSy Land](https://github.com/saasyland/saasyland.com)** · *Oct 2023 – present* · ![GitHub stars](https://img.shields.io/github/stars/saasyland/saasyland.com?style=flat&label=stars) ![GitHub forks](https://img.shields.io/github/forks/saasyland/saasyland.com?style=flat&label=forks)
+
+* An open-source foundation for production-ready SaaS apps, with accounts, payments, an admin console and documentation in nine languages. Built on TanStack Start and Cloudflare Workers.
+
+**[reactprojects.com](https://reactprojects.com)** and **[angularprojects.com](https://angularprojects.com)** · *in progress*
+
+* Project-based courses on building complete full-stack apps.
 
 <br>
 
