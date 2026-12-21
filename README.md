@@ -3,7 +3,7 @@
 
 I build software across enterprise systems and independent product development. At **IBM**, I work in the **Financial Transaction Manager (FTM)** team. FTM is a payment-processing platform that financial institutions use to orchestrate and monitor their payments. My main area is payment message entry and repair, across both the user interface and the backend-for-frontend services.
 
-Alongside IBM, I build my own projects in public, including **[SaaSy Land](https://github.com/saasyland/saasyland.com)**, an open-source foundation for production-ready SaaS apps, and two project-based course sites, **[reactprojects.com](https://reactprojects.com)** and **[angularprojects.com](https://angularprojects.com)**, which are in progress. Before IBM, I freelanced full-time, designing and delivering complete products for clients and owning everything from architecture and data modelling to backend, interface, deployment and support.
+Alongside IBM, I build [my own projects](#own-projects) in public. Before IBM, I freelanced full-time, designing and delivering complete products for clients and owning everything from architecture and data modelling to backend, interface, deployment and support.
 
 In all of these settings, most of my work has been about handling complexity: large forms with strict validation, data-heavy tables and filtering, booking and checkout flows, and payment data that has to be exactly right. I care about accessibility, performance and code that's still maintainable years later. The projects I enjoy most have a complex domain behind them: financial data, detailed standards, real-time updates, and workflows where small mistakes are expensive.
 
@@ -78,10 +78,21 @@ I fix bugs upstream in the libraries I build with.
 
 **Freelance – Software Engineer** · *Mar 2022 – Jun 2024*
 
-* **E-commerce:** a bilingual storefront and back office for a jewellery brand, with customer accounts, order management and an audit log, running serverless on Cloudflare.
-* **Booking:** a website with online appointment booking and authentication for a veterinary clinic (Next.js, TypeScript, PostgreSQL). The code is [open source](https://github.com/pjborowiecki/ARKA-Veterinary-Clinic-Page-and-Appointment-Booking-System), with 160+ stars.
-* **Working with clients:** as the sole engineer, turning business needs into requirements, estimating and planning work, and explaining technical trade-offs to non-technical owners.
-* **Open source:** created [SaaSy Land](https://github.com/saasyland/saasyland.com), an open-source starter kit for production-ready SaaS apps, with 430+ stars and 100+ forks.
+* Sole engineer for small businesses, from the first conversation to deployment and support.
+* **Veterinary clinic:** a website with online booking, where the clinic confirms or rejects each request and the customer gets an email. I later rebuilt it in Next.js and PostgreSQL as [open source](https://github.com/pjborowiecki/ARKA-Veterinary-Clinic-Page-and-Appointment-Booking-System) (160+ stars).
+* **Jewellery brand:** a bilingual online shop with its own back office, since rebuilt on TanStack Start and Cloudflare.
+
+<br>
+
+### Own Projects
+
+**[SaaSy Land](https://github.com/saasyland/saasyland.com)** · *Oct 2023 – present* · ![GitHub stars](https://img.shields.io/github/stars/saasyland/saasyland.com?style=flat&label=stars) ![GitHub forks](https://img.shields.io/github/forks/saasyland/saasyland.com?style=flat&label=forks)
+
+* An open-source foundation for production-ready SaaS apps, with accounts, payments, an admin console and documentation in nine languages. Built on TanStack Start and Cloudflare Workers.
+
+**[reactprojects.com](https://reactprojects.com)** and **[angularprojects.com](https://angularprojects.com)** · *in progress*
+
+* Project-based courses on building complete full-stack apps.
 
 <br>
 
