@@ -28,39 +28,39 @@ I fix bugs upstream in the libraries I build with.
 
 **Merged**
 
-* **[Video.js](https://github.com/videojs/video.js)** ![GitHub stars](https://img.shields.io/github/stars/videojs/video.js?style=flat&label=stars)
+* **[Video.js](https://github.com/videojs/video.js)** <img align="absmiddle" alt="GitHub stars" src="https://img.shields.io/github/stars/videojs/video.js?style=flat&label=%E2%98%85&labelColor=57606a&color=57606a">
   * [#9765](https://github.com/videojs/video.js/pull/9765): thumbnails stopped loading with HLS media adapters, because the track lookup rejected any media that wasn't an HTML element. Shipped in `@videojs/utils` 10.5.0.
-* **[Fumadocs](https://github.com/fuma-nama/fumadocs)** ![GitHub stars](https://img.shields.io/github/stars/fuma-nama/fumadocs?style=flat&label=stars)
+* **[Fumadocs](https://github.com/fuma-nama/fumadocs)** <img align="absmiddle" alt="GitHub stars" src="https://img.shields.io/github/stars/fuma-nama/fumadocs?style=flat&label=%E2%98%85&labelColor=57606a&color=57606a">
   * [#3826](https://github.com/fuma-nama/fumadocs/pull/3826): the MDX client loader typed every page's `frontmatter` and `default` exports as `unknown`, a type regression for all of its users. Shipped in `fumadocs-mdx` 15.6.1.
   * [#3856](https://github.com/fuma-nama/fumadocs/pull/3856): with TanStack Router, `usePathname()` gave components that mount during a navigation the next page's path, causing React hydration mismatches. Shipped in `fumadocs-core` 16.19.3.
   * [#3857](https://github.com/fuma-nama/fumadocs/pull/3857): every code block rendered an unnamed region landmark, so any page with two or more failed axe-core's `landmark-unique` accessibility rule. Shipped in `fumadocs-ui` 16.19.3.
   * [#3996](https://github.com/fuma-nama/fumadocs/pull/3996): on a phone, a docs page whose content was still loading lost its server-rendered HTML right after hydration and showed the loading fallback, because `useMediaQuery()` switched the sidebar to drawer mode in a synchronous render. Merged with a follow-up commit from the maintainer. Shipped in `fumadocs-core` 16.20.0.
   * [#4092](https://github.com/fuma-nama/fumadocs/pull/4092): in `@fumadocs/base-ui`, the inline table of contents' chevron never turned when the list opened. Shipped in `@fumadocs/base-ui` 16.20.5.
   * [#4104](https://github.com/fuma-nama/fumadocs/pull/4104): since `fumadocs-mdx` 16, the Vite plugin failed to compile an MDX page that another Vite plugin serves as a virtual module, because it read the modification time of a path that only exists in memory. Shipped in `fumadocs-mdx` 16.1.3.
-* **[Takumi](https://github.com/kane50613/takumi)** ![GitHub stars](https://img.shields.io/github/stars/kane50613/takumi?style=flat&label=stars)
+* **[Takumi](https://github.com/kane50613/takumi)** <img align="absmiddle" alt="GitHub stars" src="https://img.shields.io/github/stars/kane50613/takumi?style=flat&label=%E2%98%85&labelColor=57606a&color=57606a">
   * [#2560](https://github.com/kane50613/takumi/pull/2560): in the Rust rendering core, a font registered as `Geist` was hidden by the built-in, Latin-only Geist, so Cyrillic and Latin Extended text rendered as missing-glyph boxes, including through `googleFonts(["Geist"])`. Merged with follow-up commits from the maintainer. Shipped in Takumi 2.21.0.
 
 **Landed by the maintainer, crediting my patch**
 
-* **[Motion](https://github.com/motiondivision/motion)** ![GitHub stars](https://img.shields.io/github/stars/motiondivision/motion?style=flat&label=stars)
+* **[Motion](https://github.com/motiondivision/motion)** <img align="absmiddle" alt="GitHub stars" src="https://img.shields.io/github/stars/motiondivision/motion?style=flat&label=%E2%98%85&labelColor=57606a&color=57606a">
   * [#4089](https://github.com/motiondivision/motion/issues/4089): `LazyMotion` turned a failed async `features` import into an unhandled promise rejection. The repository only accepts pull requests from collaborators, so I posted a fix with a test on a branch, and the maintainer landed the same approach in [#4093](https://github.com/motiondivision/motion/pull/4093). Shipped in `motion` 15.0.0.
-* **[Better Auth](https://github.com/better-auth/better-auth)** ![GitHub stars](https://img.shields.io/github/stars/better-auth/better-auth?style=flat&label=stars)
+* **[Better Auth](https://github.com/better-auth/better-auth)** <img align="absmiddle" alt="GitHub stars" src="https://img.shields.io/github/stars/better-auth/better-auth?style=flat&label=%E2%98%85&labelColor=57606a&color=57606a">
   * [#12873](https://github.com/better-auth/better-auth/pull/12873): with the `haveIBeenPwned()` plugin enabled, `password.hash` threw "No auth context found" when called outside a request, such as in a seed or migration script. The maintainer landed the same change in [#13136](https://github.com/better-auth/better-auth/pull/13136), with me as co-author. Shipped in `better-auth` 1.7.31.
 
 **In review**
 
-* **[React Spectrum](https://github.com/adobe/react-spectrum)** ![GitHub stars](https://img.shields.io/github/stars/adobe/react-spectrum?style=flat&label=stars)
+* **[React Spectrum](https://github.com/adobe/react-spectrum)** <img align="absmiddle" alt="GitHub stars" src="https://img.shields.io/github/stars/adobe/react-spectrum?style=flat&label=%E2%98%85&labelColor=57606a&color=57606a">
   * [#11094](https://github.com/adobe/react-spectrum/issues/11094) (issue with a proposed fix, under discussion with the maintainers): loading `react-aria` made the browser recalculate styles and layout synchronously, because its keyboard module measured the visual viewport while it was imported, lengthening the task that hydrates a server-rendered page.
-* **[TanStack Router](https://github.com/TanStack/router)** ![GitHub stars](https://img.shields.io/github/stars/TanStack/router?style=flat&label=stars)
+* **[TanStack Router](https://github.com/TanStack/router)** <img align="absmiddle" alt="GitHub stars" src="https://img.shields.io/github/stars/TanStack/router?style=flat&label=%E2%98%85&labelColor=57606a&color=57606a">
   * [#8934](https://github.com/TanStack/router/pull/8934): with SSR scroll restoration, the first render after hydration scrolled the window back to the top, undoing any scrolling a visitor did while the page hydrated.
   * [#9083](https://github.com/TanStack/router/pull/9083): in WebKit browsers such as Safari, leaving a page while it was still hydrating could mark the next page's hydration data as used or delete it, so the next page could fail to hydrate. The root cause is in WebKit, which I reported as [bug 335145](https://bugs.webkit.org/show_bug.cgi?id=335145).
   * [#9315](https://github.com/TanStack/router/pull/9315): a URL with a literal `$name` in it, such as `/docs/$slug`, was redirected to `/docs/undefined`, on the server and in the browser, because the router read the requested path as a route template.
   * [#9316](https://github.com/TanStack/router/pull/9316): `useBlocker` did not protect unsaved changes in the first moments after its component appeared through a Suspense reveal or a transition, so closing the tab or navigating away went through.
-* **[WebKit](https://github.com/WebKit/WebKit)** ![GitHub stars](https://img.shields.io/github/stars/WebKit/WebKit?style=flat&label=stars)
+* **[WebKit](https://github.com/WebKit/WebKit)** <img align="absmiddle" alt="GitHub stars" src="https://img.shields.io/github/stars/WebKit/WebKit?style=flat&label=%E2%98%85&labelColor=57606a&color=57606a">
   * [Bug 336786](https://bugs.webkit.org/show_bug.cgi?id=336786) (bug report with a reduced test case): when scroll anchoring adjusts the position during a smooth `window.scrollTo()`, WebKit fires `scrollend` before the scroll has finished, then a second one at the target; Chromium fires one. On a long page the same adjustment sometimes stopped a smooth scroll to the top halfway.
-* **[Cloudflare Workers SDK](https://github.com/cloudflare/workers-sdk)** ![GitHub stars](https://img.shields.io/github/stars/cloudflare/workers-sdk?style=flat&label=stars)
+* **[Cloudflare Workers SDK](https://github.com/cloudflare/workers-sdk)** <img align="absmiddle" alt="GitHub stars" src="https://img.shields.io/github/stars/cloudflare/workers-sdk?style=flat&label=%E2%98%85&labelColor=57606a&color=57606a">
   * [#17628](https://github.com/cloudflare/workers-sdk/issues/17628) (issue with a tested fix in [#17779](https://github.com/cloudflare/workers-sdk/pull/17779); the repository takes pull requests only from registered collaborators): with `@cloudflare/vite-plugin` 2, `vite dev` could not load a Worker that imports a module `cloudflare.config.ts` also imports, because the plugin's file-access deny list covered that module, so a value both need, such as the Worker's name, had to be copied into the config.
-* **[ZBSearch](https://github.com/micheleriva/zbsearch)** ![GitHub stars](https://img.shields.io/github/stars/micheleriva/zbsearch?style=flat&label=stars)
+* **[ZBSearch](https://github.com/micheleriva/zbsearch)** <img align="absmiddle" alt="GitHub stars" src="https://img.shields.io/github/stars/micheleriva/zbsearch?style=flat&label=%E2%98%85&labelColor=57606a&color=57606a">
   * [#97](https://github.com/micheleriva/zbsearch/pull/97): once an index was frozen, a search for a word that is also a property of every JavaScript object, such as `constructor`, returned an extra hit with no document, so code that reads each hit's document threw.
 
 <br>
@@ -79,7 +79,7 @@ I fix bugs upstream in the libraries I build with.
 **Freelance – Software Engineer** · *Mar 2022 – Jun 2024*
 
 * Sole engineer for small businesses, from the first conversation to deployment and support.
-* **Veterinary clinic:** a website with online booking, where the clinic confirms or rejects each request and the customer gets an email. I later rebuilt it in Next.js and PostgreSQL as [open source](https://github.com/pjborowiecki/ARKA-Veterinary-Clinic-Page-and-Appointment-Booking-System) ![GitHub stars](https://img.shields.io/github/stars/pjborowiecki/ARKA-Veterinary-Clinic-Page-and-Appointment-Booking-System?style=flat&label=stars).
+* **Veterinary clinic:** a website with online booking, where the clinic confirms or rejects each request and the customer gets an email. I later rebuilt it in Next.js and PostgreSQL as [open source](https://github.com/pjborowiecki/ARKA-Veterinary-Clinic-Page-and-Appointment-Booking-System) <img align="absmiddle" alt="GitHub stars" src="https://img.shields.io/github/stars/pjborowiecki/ARKA-Veterinary-Clinic-Page-and-Appointment-Booking-System?style=flat&label=%E2%98%85&labelColor=57606a&color=57606a">.
 * **Jewellery brand:** a bilingual online shop with its own back office, since rebuilt on TanStack Start and Cloudflare.
 
 <br>
@@ -94,7 +94,7 @@ Modules included Reinforcement Learning (98%, the top result in my year) and Dee
 
 ### Own Projects
 
-**[SaaSy Land](https://github.com/saasyland/saasyland.com)** · *Oct 2023 – present* · ![GitHub stars](https://img.shields.io/github/stars/saasyland/saasyland.com?style=flat&label=stars) ![GitHub forks](https://img.shields.io/github/forks/saasyland/saasyland.com?style=flat&label=forks)
+**[SaaSy Land](https://github.com/saasyland/saasyland.com)** · *Oct 2023 – present* · <img align="absmiddle" alt="GitHub stars" src="https://img.shields.io/github/stars/saasyland/saasyland.com?style=flat&label=%E2%98%85&labelColor=57606a&color=57606a"> <img align="absmiddle" alt="GitHub forks" src="https://img.shields.io/github/forks/saasyland/saasyland.com?style=flat&label=forks&labelColor=57606a&color=57606a">
 
 * An open-source foundation for production-ready SaaS apps, with accounts, payments, an admin console and documentation in nine languages. Built on TanStack Start and Cloudflare Workers.
 
