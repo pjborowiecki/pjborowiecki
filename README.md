@@ -81,7 +81,7 @@ I fix bugs upstream in the libraries I build with.
 
 * Sole engineer for small businesses, from the first conversation to deployment and support.
 * **Veterinary clinic:** a website with online booking, where the clinic confirms or rejects each request and the customer gets an email. I later rebuilt it in Next.js and PostgreSQL as [open source](https://github.com/pjborowiecki/ARKA-Veterinary-Clinic-Page-and-Appointment-Booking-System) <img align="absmiddle" alt="GitHub stars" src="https://img.shields.io/github/stars/pjborowiecki/ARKA-Veterinary-Clinic-Page-and-Appointment-Booking-System?style=flat&label=%E2%98%85&labelColor=57606a&color=57606a">.
-* **Jewellery brand:** a bilingual online shop with its own back office, since rebuilt on TanStack Start and Cloudflare.
+* **Jewellery brand:** a bilingual online shop with its own back office, since rebuilt on TanStack Start and Cloudflare, with [public source code](https://github.com/pjborowiecki/martebizuteria.pl) <img align="absmiddle" alt="GitHub stars" src="https://img.shields.io/github/stars/pjborowiecki/martebizuteria.pl?style=flat&label=%E2%98%85&labelColor=57606a&color=57606a">.
 
 <br>
 
