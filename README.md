@@ -53,6 +53,16 @@ I fix bugs upstream in the libraries I build with.
 
 **In review**
 
+* **[Video.js](https://github.com/videojs/video.js)** <img align="absmiddle" alt="GitHub stars" src="https://img.shields.io/github/stars/videojs/video.js?style=flat&label=%E2%98%85&labelColor=57606a&color=57606a">
+  * [#10067](https://github.com/videojs/video.js/issues/10067) (issue with a tested fix on a branch, since pull requests are limited to the team): replacing the video while its chapters or subtitles changed in the same React update crashed the player.
+* **[undici](https://github.com/nodejs/undici)** <img align="absmiddle" alt="GitHub stars" src="https://img.shields.io/github/stars/nodejs/undici?style=flat&label=%E2%98%85&labelColor=57606a&color=57606a">
+  * [#6463](https://github.com/nodejs/undici/issues/6463) (issue with a tested fix on a branch): cancelling a `Response` body that nobody had read left its Node.js stream open, and Node.js 26 ends the process when it collects the open file.
+* **[Sonner](https://github.com/emilkowalski/sonner)** <img align="absmiddle" alt="GitHub stars" src="https://img.shields.io/github/stars/emilkowalski/sonner?style=flat&label=%E2%98%85&labelColor=57606a&color=57606a">
+  * [#827](https://github.com/emilkowalski/sonner/pull/827): an entry without the injected stylesheet. The injection makes the browser recalculate the style of the whole page just before hydration, and a strict Content Security Policy blocks it, which leaves toasts unstyled.
+* **[SonarJS](https://github.com/SonarSource/SonarJS)** <img align="absmiddle" alt="GitHub stars" src="https://img.shields.io/github/stars/SonarSource/SonarJS?style=flat&label=%E2%98%85&labelColor=57606a&color=57606a">
+  * [#8671](https://github.com/SonarSource/SonarJS/pull/8671): the rule against hardcoded IP addresses reported documentation IPv6 addresses written in full (`2001:0db8:`) or in upper case, although it accepts the short form.
+* **[Base UI](https://github.com/mui/base-ui)** <img align="absmiddle" alt="GitHub stars" src="https://img.shields.io/github/stars/mui/base-ui?style=flat&label=%E2%98%85&labelColor=57606a&color=57606a">
+  * [#6709](https://github.com/mui/base-ui/issues/6709) (issue with a reproduction and measurements): hydrating a Scroll Area made the browser restyle the whole page, because it registers its CSS properties from JavaScript.
 * **[React Spectrum](https://github.com/adobe/react-spectrum)** <img align="absmiddle" alt="GitHub stars" src="https://img.shields.io/github/stars/adobe/react-spectrum?style=flat&label=%E2%98%85&labelColor=57606a&color=57606a">
   * [#11094](https://github.com/adobe/react-spectrum/issues/11094) (issue with a proposed fix, under discussion with the maintainers): loading `react-aria` made the browser recalculate styles and layout synchronously, because its keyboard module measured the visual viewport while it was imported, lengthening the task that hydrates a server-rendered page.
 * **[TanStack Router](https://github.com/TanStack/router)** <img align="absmiddle" alt="GitHub stars" src="https://img.shields.io/github/stars/TanStack/router?style=flat&label=%E2%98%85&labelColor=57606a&color=57606a">
@@ -61,9 +71,14 @@ I fix bugs upstream in the libraries I build with.
   * [#9315](https://github.com/TanStack/router/pull/9315): a URL with a literal `$name` in it, such as `/docs/$slug`, was redirected to `/docs/undefined`, on the server and in the browser, because the router read the requested path as a route template.
   * [#9316](https://github.com/TanStack/router/pull/9316): `useBlocker` did not protect unsaved changes in the first moments after its component appeared through a Suspense reveal or a transition, so closing the tab or navigating away went through.
   * [#9355](https://github.com/TanStack/router/pull/9355): a page's loading skeleton (`pendingComponent`) that is split into its own chunk was shown before that chunk had loaded, so the parent layout's skeleton replaced the header and sidebar already on screen.
+  * [#9382](https://github.com/TanStack/router/issues/9382) (issue with the change on a branch): the TanStack Start guides and agent skills said that a module cannot read `process.env` on Cloudflare Workers, which has not been true since compatibility date 2025-04-01.
 * **[WebKit](https://github.com/WebKit/WebKit)** <img align="absmiddle" alt="GitHub stars" src="https://img.shields.io/github/stars/WebKit/WebKit?style=flat&label=%E2%98%85&labelColor=57606a&color=57606a">
   * [Bug 335145](https://bugs.webkit.org/show_bug.cgi?id=335145) (bug report with a reduced test case, since confirmed by another developer on macOS and WebKitGTK): `fetch()` callbacks of a page that has been replaced can still run, with `window` already pointing at the next page, so the old page's code reads and changes the new page's globals.
   * [Bug 336786](https://bugs.webkit.org/show_bug.cgi?id=336786) (bug report with a reduced test case): when scroll anchoring adjusts the position during a smooth `window.scrollTo()`, WebKit fires `scrollend` before the scroll has finished, then a second one at the target; Chromium fires one. On a long page the same adjustment sometimes stopped a smooth scroll to the top halfway.
+* **[Cloudflare Workers SDK](https://github.com/cloudflare/workers-sdk)** <img align="absmiddle" alt="GitHub stars" src="https://img.shields.io/github/stars/cloudflare/workers-sdk?style=flat&label=%E2%98%85&labelColor=57606a&color=57606a">
+  * [#17863](https://github.com/cloudflare/workers-sdk/issues/17863) (issue with a reproduction): local development keeps a trace of every request, so the store on disk grows without a limit.
+* **[React Doctor](https://github.com/millionco/react-doctor)** <img align="absmiddle" alt="GitHub stars" src="https://img.shields.io/github/stars/millionco/react-doctor?style=flat&label=%E2%98%85&labelColor=57606a&color=57606a">
+  * [#2885](https://github.com/millionco/react-doctor/issues/2885) (issue with a reproduction): a rule about browser globals reported code that TanStack Router's `useHydrated` already protects.
 
 <br>
 
