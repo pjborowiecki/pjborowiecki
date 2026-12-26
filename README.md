@@ -53,6 +53,8 @@ I fix bugs upstream in the libraries I build with.
 
 **In review**
 
+* **[Better Auth](https://github.com/better-auth/better-auth)** <img align="absmiddle" alt="GitHub stars" src="https://img.shields.io/github/stars/better-auth/better-auth?style=flat&label=%E2%98%85&labelColor=57606a&color=57606a">
+  * [#13648](https://github.com/better-auth/better-auth/pull/13648): the cookie plugin for TanStack Start kept the bundler from merging small files, so an app on Cloudflare Workers was built into more files than needed.
 * **[Video.js](https://github.com/videojs/video.js)** <img align="absmiddle" alt="GitHub stars" src="https://img.shields.io/github/stars/videojs/video.js?style=flat&label=%E2%98%85&labelColor=57606a&color=57606a">
   * [#10067](https://github.com/videojs/video.js/issues/10067) (issue with a tested fix on a branch, since pull requests are limited to the team): replacing the video while its chapters or subtitles changed in the same React update crashed the player.
 * **[undici](https://github.com/nodejs/undici)** <img align="absmiddle" alt="GitHub stars" src="https://img.shields.io/github/stars/nodejs/undici?style=flat&label=%E2%98%85&labelColor=57606a&color=57606a">
