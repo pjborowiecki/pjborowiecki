@@ -53,11 +53,6 @@ I fix bugs upstream in the libraries I build with.
 * **[TanStack Router](https://github.com/TanStack/router)** <img align="absmiddle" alt="GitHub stars" src="https://img.shields.io/github/stars/TanStack/router?style=flat&label=%E2%98%85&labelColor=57606a&color=57606a">
   * [#8933](https://github.com/TanStack/router/issues/8933) (issue with a reproduction, and a tested fix in [#8934](https://github.com/TanStack/router/pull/8934)): with SSR scroll restoration, the first render after hydration scrolled the window back to the top, undoing any scrolling a visitor did while the page hydrated. A maintainer fixed it as part of a rewrite of the scroll code in [#9416](https://github.com/TanStack/router/pull/9416), which closed my report. Ships in the next `@tanstack/router-core` release.
 
-**Traced to Node.js**
-
-* **[undici](https://github.com/nodejs/undici)** <img align="absmiddle" alt="GitHub stars" src="https://img.shields.io/github/stars/nodejs/undici?style=flat&label=%E2%98%85&labelColor=57606a&color=57606a">
-  * [#6463](https://github.com/nodejs/undici/issues/6463) (issue with a reproduction, and a tested fix in [#6464](https://github.com/nodejs/undici/pull/6464)): cancelling a `Response` body that nobody had read left its Node.js stream open, and Node.js 26 ends the process when it collects the open file. The cause is a regression in Node.js 14.10, not in undici, so both are closed there and the fix belongs in Node.js.
-
 **In review**
 
 * **[Better Auth](https://github.com/better-auth/better-auth)** <img align="absmiddle" alt="GitHub stars" src="https://img.shields.io/github/stars/better-auth/better-auth?style=flat&label=%E2%98%85&labelColor=57606a&color=57606a">
