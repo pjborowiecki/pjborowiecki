@@ -58,7 +58,7 @@ I fix bugs upstream in the libraries I build with.
 * **[Better Auth](https://github.com/better-auth/better-auth)** <img align="absmiddle" alt="GitHub stars" src="https://img.shields.io/github/stars/better-auth/better-auth?style=flat&label=%E2%98%85&labelColor=57606a&color=57606a">
   * [#13648](https://github.com/better-auth/better-auth/pull/13648): the cookie plugin for TanStack Start kept the bundler from merging small files, so an app on Cloudflare Workers was built into more files than needed.
 * **[Video.js](https://github.com/videojs/video.js)** <img align="absmiddle" alt="GitHub stars" src="https://img.shields.io/github/stars/videojs/video.js?style=flat&label=%E2%98%85&labelColor=57606a&color=57606a">
-  * [#10067](https://github.com/videojs/video.js/issues/10067) (issue with a [tested fix on a branch](https://github.com/videojs/video.js/compare/main...pjborowiecki:video.js:fix/detached-media-text-tracks), since pull requests are limited to the team, which has opened [#10075](https://github.com/videojs/video.js/pull/10075) based on it): replacing the video while its chapters or subtitles changed in the same React update crashed the player.
+  * [#10067](https://github.com/videojs/video.js/issues/10067) (issue with a [tested fix on a branch](https://github.com/videojs/video.js/compare/main...pjborowiecki:video.js:fix/detached-media-text-tracks), since pull requests are limited to the team; its [#10075](https://github.com/videojs/video.js/pull/10075), based on that branch and with me as co-author, is approved): replacing the video while its chapters or subtitles changed in the same React update crashed the player.
 * **[Sonner](https://github.com/emilkowalski/sonner)** <img align="absmiddle" alt="GitHub stars" src="https://img.shields.io/github/stars/emilkowalski/sonner?style=flat&label=%E2%98%85&labelColor=57606a&color=57606a">
   * [#827](https://github.com/emilkowalski/sonner/pull/827): an entry without the injected stylesheet. The injection makes the browser recalculate the style of the whole page just before hydration, and a strict Content Security Policy blocks it, which leaves toasts unstyled.
 * **[SonarJS](https://github.com/SonarSource/SonarJS)** <img align="absmiddle" alt="GitHub stars" src="https://img.shields.io/github/stars/SonarSource/SonarJS?style=flat&label=%E2%98%85&labelColor=57606a&color=57606a">
@@ -84,6 +84,7 @@ I fix bugs upstream in the libraries I build with.
   * [#331](https://github.com/cloudflare/skills/issues/331) (issue with a proposed fix): the review skill for Workers asked for the `nodejs_compat` flag, which is on by default since compatibility date 2026-08-04.
 * **[React Doctor](https://github.com/millionco/react-doctor)** <img align="absmiddle" alt="GitHub stars" src="https://img.shields.io/github/stars/millionco/react-doctor?style=flat&label=%E2%98%85&labelColor=57606a&color=57606a">
   * [#2885](https://github.com/millionco/react-doctor/issues/2885) (issue with a reproduction): a rule about browser globals reported code that TanStack Router's `useHydrated` already protects.
+  * [#2889](https://github.com/millionco/react-doctor/issues/2889) (issue with a reproduction): a rule reported a `POST` server function of TanStack Start as a `GET` that writes, when its method comes from a constant such as `HTTP.METHOD.POST`.
 
 <br>
 
